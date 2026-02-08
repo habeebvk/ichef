@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419057195693",
+    "project_id": "i-chef-project",
+    "storage_bucket": "i-chef-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419057195693:android:9cf3fddc1ba8d32fdac424",
+        "android_client_info": {
+          "package_name": "com.example.ichef"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAe3nS32hVUeyY0ixLSwvIBFifMdSg4qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

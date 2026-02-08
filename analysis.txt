@@ -1,0 +1,5 @@
+﻿Analyzing ichef...                                              
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\home\home_screen.dart:233:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\home\home_screen.dart:289:52 - deprecated_member_use
+
